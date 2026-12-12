@@ -13,6 +13,7 @@ Thomas D. Jarvis, Founder, JE Horizon LLC
 - [Q-RAG: Binary Passage Relevance on CPU](./q-rag/)
 - [Training a 308M Decoder on an RTX 5070 Ti](./rtx-5070-ti-training/)
 - [Adapting SmolLM2-360M to Gaming Text](./q-gaming-adaptation/)
+- [JEH-SCOPE: Qwen4 PLE quantization](./scope-quant/) · [17.4 GB GGUF](https://huggingface.co/tjarvis91/Qwen4-35B-A3B-Uncensored-JEH-SCOPE-17.4GB)
 
 ## Research previews
 
