@@ -22,3 +22,9 @@ We grouped 99,672 source rows into 71,603 structural signatures and kept 4,096 g
   url = {https://jehorizon.com/research/legacy-brain-crystallization/}
 }
 ```
+
+## Attribution
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Original research prose is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use the BibTeX in the Citation section above.

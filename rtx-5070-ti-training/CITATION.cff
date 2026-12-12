@@ -6,6 +6,7 @@ authors:
 - family-names: Jarvis
   given-names: Thomas D.
   affiliation: JE Horizon LLC
+  website: https://jehorizon.com
 url: https://jehorizon.com/research/rtx-5070-ti-training/
 repository-code: https://github.com/jarvist0254/research/tree/main/rtx-5070-ti-training
 keywords:
@@ -20,7 +21,9 @@ preferred-citation:
   - family-names: Jarvis
     given-names: Thomas D.
     affiliation: JE Horizon LLC
+    website: https://jehorizon.com
   institution:
     name: JE Horizon LLC
   year: 2026
   url: https://jehorizon.com/research/rtx-5070-ti-training/
+license: CC-BY-4.0

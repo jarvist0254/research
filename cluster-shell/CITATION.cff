@@ -6,6 +6,7 @@ authors:
 - family-names: Jarvis
   given-names: Thomas D.
   affiliation: JE Horizon LLC
+  website: https://jehorizon.com
 url: https://jehorizon.com/research/cluster-shell/
 repository-code: https://github.com/jarvist0254/research/tree/main/cluster-shell
 keywords:
@@ -21,7 +22,9 @@ preferred-citation:
   - family-names: Jarvis
     given-names: Thomas D.
     affiliation: JE Horizon LLC
+    website: https://jehorizon.com
   institution:
     name: JE Horizon LLC
   year: 2026
   url: https://jehorizon.com/research/cluster-shell/
+license: CC-BY-4.0

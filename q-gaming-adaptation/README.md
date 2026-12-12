@@ -22,3 +22,9 @@ We continued pretraining SmolLM2-360M on gaming and general English for 12 hours
   url         = {https://jehorizon.com/research/q-gaming-adaptation/}
 }
 ```
+
+## Attribution
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Original research prose is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use the BibTeX in the Citation section above.

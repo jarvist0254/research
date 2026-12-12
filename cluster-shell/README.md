@@ -23,3 +23,9 @@ Cluster Shell routes a decision row to compact specialists and records every sta
   url = {https://jehorizon.com/research/cluster-shell/}
 }
 ```
+
+## Attribution
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Original research prose is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use the BibTeX in the Citation section above.

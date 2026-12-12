@@ -23,3 +23,9 @@ Our May 2026 training audit reports 2,392.5 tokens/s for a 60-step benchmark at 
   url = {https://jehorizon.com/research/rtx-5070-ti-training/}
 }
 ```
+
+## Attribution
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Original research prose is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use the BibTeX in the Citation section above.

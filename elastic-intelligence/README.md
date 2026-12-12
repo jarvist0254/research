@@ -23,3 +23,9 @@ Four frozen networks each saw one quadrant of a handwritten digit. On the same 3
   url = {https://jehorizon.com/research/elastic-intelligence/}
 }
 ```
+
+## Attribution
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Original research prose is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use the BibTeX in the Citation section above.

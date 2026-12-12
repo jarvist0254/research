@@ -24,3 +24,9 @@ A CPU comparison of a LookAtMyQuant Qwen3-4B archive (1.118 GiB) and a Qwen3-1.7
   url = {https://jehorizon.com/research/lookatmyquant-cpu/}
 }
 ```
+
+## Attribution
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Original research prose is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use the BibTeX in the Citation section above.

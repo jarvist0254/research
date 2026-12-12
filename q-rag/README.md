@@ -24,3 +24,9 @@ On 250 NFCorpus and SciFact query–passage pairs, Q-RAG's fixed decision rule s
   url         = {https://jehorizon.com/research/q-rag/}
 }
 ```
+
+## Attribution
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Original research prose is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use the BibTeX in the Citation section above.
