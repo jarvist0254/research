@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: Cite the canonical JE Horizon paper when using this research.
+type: software
+title: 'Legacy Brain Crystallization: Weighted Corpus Compression'
+authors:
+- family-names: Jarvis
+  given-names: Thomas D.
+  affiliation: JE Horizon LLC
+url: https://jehorizon.com/research/legacy-brain-crystallization/
+repository-code: https://github.com/jarvist0254/research/tree/main/legacy-brain-crystallization
+keywords:
+- dataset-distillation
+- trace-extraction
+- dataset-curation
+- reproducibility
+preferred-citation:
+  type: report
+  title: 'Legacy Brain Crystallization: Weighted Corpus Compression'
+  authors:
+  - family-names: Jarvis
+    given-names: Thomas D.
+    affiliation: JE Horizon LLC
+  institution:
+    name: JE Horizon LLC
+  year: 2026
+  url: https://jehorizon.com/research/legacy-brain-crystallization/

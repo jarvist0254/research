@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: Cite the canonical JE Horizon paper when using this research.
+type: software
+title: 'Cluster Shell: Routed Specialists and Runtime Evidence'
+authors:
+- family-names: Jarvis
+  given-names: Thomas D.
+  affiliation: JE Horizon LLC
+url: https://jehorizon.com/research/cluster-shell/
+repository-code: https://github.com/jarvist0254/research/tree/main/cluster-shell
+keywords:
+- specialist-routing
+- regime-label-lookup
+- local-inference
+- runtime-benchmark
+- windows
+preferred-citation:
+  type: report
+  title: 'Cluster Shell: Routed Specialists and Runtime Evidence'
+  authors:
+  - family-names: Jarvis
+    given-names: Thomas D.
+    affiliation: JE Horizon LLC
+  institution:
+    name: JE Horizon LLC
+  year: 2026
+  url: https://jehorizon.com/research/cluster-shell/

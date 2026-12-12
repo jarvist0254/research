@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Use the per-paper citation for individual results. Cite this collection to
+  reference the repository as a whole.
+type: software
+title: JE Horizon Research
+authors:
+- given-names: Thomas D.
+  family-names: Jarvis
+  affiliation: JE Horizon LLC
+repository-code: https://github.com/jarvist0254/research
+url: https://jehorizon.com/research/

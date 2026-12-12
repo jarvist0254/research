@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: Cite the canonical JE Horizon paper when using this research.
+type: software
+title: Training a 308M Decoder on an RTX 5070 Ti
+authors:
+- family-names: Jarvis
+  given-names: Thomas D.
+  affiliation: JE Horizon LLC
+url: https://jehorizon.com/research/rtx-5070-ti-training/
+repository-code: https://github.com/jarvist0254/research/tree/main/rtx-5070-ti-training
+keywords:
+- single-gpu-training
+- pytorch
+- bf16
+- throughput
+preferred-citation:
+  type: report
+  title: Training a 308M Decoder on an RTX 5070 Ti
+  authors:
+  - family-names: Jarvis
+    given-names: Thomas D.
+    affiliation: JE Horizon LLC
+  institution:
+    name: JE Horizon LLC
+  year: 2026
+  url: https://jehorizon.com/research/rtx-5070-ti-training/

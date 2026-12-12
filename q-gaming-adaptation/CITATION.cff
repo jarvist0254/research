@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: Cite the canonical JE Horizon paper when using this research.
+type: software
+title: Adapting SmolLM2-360M to Gaming Text
+authors:
+- family-names: Jarvis
+  given-names: Thomas D.
+  affiliation: JE Horizon LLC
+url: https://jehorizon.com/research/q-gaming-adaptation/
+repository-code: https://github.com/jarvist0254/research/tree/main/q-gaming-adaptation
+keywords:
+- domain-adaptation
+- smollm2
+- continued-pretraining
+- perplexity
+preferred-citation:
+  type: report
+  title: Adapting SmolLM2-360M to Gaming Text
+  authors:
+  - family-names: Jarvis
+    given-names: Thomas D.
+    affiliation: JE Horizon LLC
+  institution:
+    name: JE Horizon LLC
+  year: 2026
+  url: https://jehorizon.com/research/q-gaming-adaptation/
