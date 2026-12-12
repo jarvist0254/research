@@ -2,6 +2,8 @@
 
 Thomas D. Jarvis, Founder, JE Horizon LLC
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 [Read the full technical reports at JE Horizon](https://jehorizon.com/research/)
 
 - [Cluster Shell: Routed Specialists and Runtime Evidence](./cluster-shell/)
@@ -45,3 +47,7 @@ Original research prose is licensed under [CC BY 4.0](https://creativecommons.or
   url = {https://jehorizon.com/research/}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
