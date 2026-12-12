@@ -15,9 +15,30 @@ Thomas D. Jarvis, Founder, JE Horizon LLC
 - [Adapting SmolLM2-360M to Gaming Text](./q-gaming-adaptation/)
 - [JEH-SCOPE: Qwen4 PLE quantization](./scope-quant/) · [17.4 GB GGUF](https://huggingface.co/tjarvis91/Qwen4-35B-A3B-Uncensored-JEH-SCOPE-17.4GB)
 
-## Elastic Intelligence
+## Qovaryx scratch bases
 
-One billion parameters, nine execution modes: [EXPERIMENTAL Elastic Intelligence scratch base v3](https://huggingface.co/tjarvis91/qovaryx-elastic-intelligence-1b-scratch-base-v3-experimental) lets you test which components run and how deeply they connect. Untrained random weights; no model-quality or efficiency claim.
+Qovaryx scratch bases are randomly initialized starting points for training experiments. The v1 repositories remain available for reference. Use v2 for a standard Transformers training starter or experimental v3 to explore selective execution of model components.
+
+| Size | v1 · original | v2 · modernized | v3 · Elastic Intelligence |
+| --- | --- | --- | --- |
+| 50M | [50M v1](https://huggingface.co/tjarvis91/qovaryx-50m-scratch-base) | [50M v2](https://huggingface.co/tjarvis91/qovaryx-50m-scratch-base-v2) | |
+| 350M | [350M v1](https://huggingface.co/tjarvis91/qovaryx-350m-scratch-base) | [350M v2](https://huggingface.co/tjarvis91/qovaryx-350m-scratch-base-v2) | |
+| 1B | [1B v1](https://huggingface.co/tjarvis91/qovaryx-1b-scratch-base) | [1B v2](https://huggingface.co/tjarvis91/qovaryx-1b-scratch-base-v2) | [1B v3 experimental](https://huggingface.co/tjarvis91/qovaryx-elastic-intelligence-1b-scratch-base-v3-experimental) |
+| 3B | [3B v1](https://huggingface.co/tjarvis91/qovaryx-3b-scratch-base) | [3B v2](https://huggingface.co/tjarvis91/qovaryx-3b-scratch-base-v2) | Coming soon · pending review |
+
+### What changed in v2
+
+The original templates used custom or incomplete loading paths and PyTorch pickle weight files. All four v2 sizes use a stock Llama decoder and safetensors, so they load through standard Transformers Auto classes without running remote model code. The redesign uses deeper, narrower decoders, drops task-specific heads, and adds width- and depth-scaled initialization, a shared 32,000-entry tokenizer with chat and tool markers, and a training starter with finite-loss checks. Start a fresh run with v2. The new shapes and tokenizer make v1 checkpoints incompatible.
+
+All four initialized models passed stock loading and finite forward-pass checks. The 20-step runs check that training executes on a small templated sample. The 3B run used a reduced-precision CPU recipe. Model quality and full-context behavior remain unmeasured, the 1B architecture is an unvalidated interpolation, and exact seed reproduction depends on the PyTorch version. On the held-out tokenizer comparison with v1 3B, v2 used fewer tokens for Python and more for English prose and number-heavy JSON.
+
+### What v3 tests
+
+The published 1B Elastic Intelligence template reuses the v2 tokenizer. It combines a foundation and two specialists with gated connections and nine selectable execution modes. The release uses random weights and custom model code. The smoke runs exercise the implementation. Language-model quality, efficiency gains, and learned routing remain unvalidated. The separate [Elastic Intelligence paper](https://jehorizon.com/research/elastic-intelligence/) reports a digit experiment.
+
+Hugging Face collections · [Qovaryx](https://huggingface.co/collections/Qovaryx/je-horizon-research-6b1c996092de2f0b69077b48) · [tjarvis91](https://huggingface.co/collections/tjarvis91/je-horizon-research-6b1caf7492de2f0b690a7035)
+
+[Read the release notes on JE Horizon](https://jehorizon.com/research/qovaryx-scratch-bases/).
 
 ## Research previews
 
