@@ -15,6 +15,10 @@ Thomas D. Jarvis, Founder, JE Horizon LLC
 - [Adapting SmolLM2-360M to Gaming Text](./q-gaming-adaptation/)
 - [JEH-SCOPE: Qwen4 PLE quantization](./scope-quant/) · [17.4 GB GGUF](https://huggingface.co/tjarvis91/Qwen4-35B-A3B-Uncensored-JEH-SCOPE-17.4GB)
 
+## Elastic Intelligence
+
+One billion parameters, nine execution modes: [EXPERIMENTAL Elastic Intelligence scratch base v3](https://huggingface.co/tjarvis91/qovaryx-elastic-intelligence-1b-scratch-base-v3-experimental) lets you test which components run and how deeply they connect. Untrained random weights; no model-quality or efficiency claim.
+
 ## Research previews
 
 ### Pool Forge
