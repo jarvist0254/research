@@ -1,0 +1,368 @@
+{
+  "observed_utc": "2026-12-13T09:23:51+00:00",
+  "models": [
+    {
+      "repo": "tjarvis91/Llama-3.2-1B-Instruct-quanted",
+      "revision": "586c93e665ae6455eb23aa0e072b016459665c4b",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 608935832,
+          "sha256": "7502ad6ad10e28b13a8ed8dea81d1dbb407dde18da41d04df00b8e39970145a6"
+        },
+        {
+          "path": "reference.safetensors",
+          "bytes": 12056404,
+          "sha256": "b3ad07d490b579f16544a21cf5460e11f691772f4e7193bf3fea394ef1b79a7e"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Q-CmdSafe-50M-Sovereign",
+      "revision": "4c2e952ad3a7ea06f874b86e422b0f28bdbbbdcc",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 214021799,
+          "sha256": "3248fd699b88f3b663a748ad7c4e3dd0120081834f72226033dd5948c386ea54"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Q-Coder-50M-Sovereign",
+      "revision": "1ab7bb9233e4ea5cb6fa85ea582ffc5fe98501d8",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 214021799,
+          "sha256": "68cf9c9a56a2a7cfe850016b7f6cbbcedbfa28404a376b00fc6d27196fd5a975"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Q-DocCite-50M-Sovereign",
+      "revision": "0b864e9eb0ee6dc4df462fe53cec9b2f16c18894",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 214021863,
+          "sha256": "67cd84894c7f418eeaa93240bb8e343deecd62d225f71b589c949dbf98c9da92"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Q-FinCite-50M-Sovereign",
+      "revision": "8609051a0b47ea3d0d63a319a1b056cf4563dadb",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 214021863,
+          "sha256": "53581848c7d774493b84694beb877ca6b53b901bf90b1421c8fdc92af4a1d221"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Q-Invoice-50M-Sovereign",
+      "revision": "cb31d6e6df97d350833114c1c97f0fa980473bd3",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 214021799,
+          "sha256": "3145fcf896aabf62d17a752b516a69380e460ad5d4e49ec6a0c12d2802dce072"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Q-Meeting-50M-Sovereign",
+      "revision": "85a165e265b3ab239eddf7b963a9ca5bcc55fd19",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 214021863,
+          "sha256": "47a33e224184425b75b63dcb2202f78694bb438a611f578d42de39269b93cec4"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Q-RAG-50M-Sovereign",
+      "revision": "0788ce8f09adb70237e4530cb1e1ee7f5c488582",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 214021799,
+          "sha256": "2ba3624a78ce643bdcd9d055715508ac25dd62e43332b7b8a5d1985ce3819357"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Q-SheetExtract-50M-Sovereign",
+      "revision": "7ea5326c6101d7ad66e0f162d7cdeb317d211ee5",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 214021799,
+          "sha256": "4df1a9c178af6dc1f98b7f3dec3c4d9be646d60ae2a1d6d0dbe597521fe7022c"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Q-ToolCall-50M-Sovereign",
+      "revision": "3bdbe48b063b9c5adecd02731430e7fc54415ff4",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 214021863,
+          "sha256": "774b62d4fb10bcedfe43747a5cfe20c34cb47cf13994f21fffed5a311f537b57"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Q-Triage-50M-Sovereign",
+      "revision": "a9560404aacdd78cd0ead3d53e5501fd34d77d9f",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 214021799,
+          "sha256": "ee87f26e0681f8da154ccd737a38634ee02ce40f647026f308358c13b4d44c3c"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Qwen2.5-Coder-1.5B-Instruct-quanted",
+      "revision": "3334dc22481bf8236bea3896370a654394446e59",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 581541696,
+          "sha256": "6c02e9e3f45e4e6658a335c8ec07008198d13f26c8120fe9ae83798d64479f2e"
+        },
+        {
+          "path": "reference.safetensors",
+          "bytes": 13978448,
+          "sha256": "d34eb85ea86071fe8b3a2fffbbb11e94bd6286e89b7b24cbfb03e81fb9f7f795"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Qwen3-4B-Instruct-2507-JEH-IQ3_M-2.00GB",
+      "revision": "916dc436f4563e69aa59e4927239268427f89051",
+      "files": [
+        {
+          "path": "Qwen3-4B-Instruct-2507-JEH-IQ3_M-2.00GB.gguf",
+          "bytes": 2003445248,
+          "sha256": "783541c1a43dc87f898594de985257b68ba1563222d46a86bcf0cd6c221adbc3"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Qwen3-4B-Instruct-2507-JEH-IQ4_XS-2.27GB",
+      "revision": "9dfc5ec3bdc8040e356070cdf9ddd4dfd404fc11",
+      "files": [
+        {
+          "path": "Qwen3-4B-Instruct-2507-JEH-IQ4_XS-2.27GB.gguf",
+          "bytes": 2270750208,
+          "sha256": "262804270f56b68ac6a0ad96bbc9083d6f781af794c5546484d235009823c9bb"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Qwen3-4B-Instruct-2507-quanted",
+      "revision": "2fe3379d43591eecd58ca264bfd1dd2749314362",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 1200402152,
+          "sha256": "43d73fea562b73d26d983256a3b432c3b43c0f07415ffa9c8479914ada0c40f4"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/Qwen4-35B-A3B-Uncensored-JEH-SCOPE-17.4GB",
+      "revision": "2ee40bf68f77390642c674b99d1311993ec0547d",
+      "files": [
+        {
+          "path": "Qwen4-35B-A3B-Uncensored-JEH-SCOPE-IQ2_XXS-00001-of-00002.gguf",
+          "bytes": 11619170592,
+          "sha256": "826c0e808837462bef133e96af5e3d32d36ad73d2b55aa73287af796e2ae1597"
+        },
+        {
+          "path": "Qwen4-35B-A3B-Uncensored-JEH-SCOPE-IQ2_XXS-00002-of-00002.gguf",
+          "bytes": 5760129216,
+          "sha256": "9bbae97d7890fc798686fd2a87d117eb77c031997d766180a5264406a56dcb84"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/qovaryx-1b-scratch-base",
+      "revision": "e502ff3d4c5d5f1768ba73ebab3fcb03eb1789d7",
+      "files": [
+        {
+          "path": "pytorch_model.bin",
+          "bytes": 2137363454,
+          "sha256": "8dbfae31712dbebb54d11411ed4082ea2e3a96ce5f81afad43033a320fc85766"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/qovaryx-1b-scratch-base-v2",
+      "revision": "2a018b88ae12ff98519cb8d8083edc5185e78f23",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 4019105176,
+          "sha256": "e4312cb7ba95afba81b7972d068fa6863685c9b6d57b3a39c0f2bb09e76f0aaa"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/qovaryx-350m-scratch-base",
+      "revision": "b940feb926d31541c72fece6383613a4c1a3192b",
+      "files": [
+        {
+          "path": "pytorch_model.bin",
+          "bytes": 692864083,
+          "sha256": "6c24cb3e6bc86e6fd9a84ba85fd7c9ddfffb320357cfa11116539558e95017e8"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/qovaryx-350m-scratch-base-v2",
+      "revision": "456c73572f2b044bc63d7f3d606e6731a727f9f7",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 1381453368,
+          "sha256": "770ac49410b160c94d173756a0aba632ed8ce72957833e91b1e3b0743f5d7e6d"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/qovaryx-3b-scratch-base",
+      "revision": "bd1d77a08d4250503d762a1945303613008cdfb2",
+      "files": [
+        {
+          "path": "pytorch_model.pt",
+          "bytes": 6133493555,
+          "sha256": "eccc1ee3e4b0dfa4bc1d3b7f9ca6fc821840bfafc43c80983c16925a5b355e7f"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/qovaryx-3b-scratch-base-v2",
+      "revision": "997d107e72953f24f38941314bf38ab3814fdab4",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 5755970480,
+          "sha256": "564ad2d6fc419a499add35bf56b65cadf0cd866133ea15a55d2e426db6e761a5"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/qovaryx-50m-scratch-base",
+      "revision": "faf8b07de977084cfa398d419a9bed1e759e568c",
+      "files": [
+        {
+          "path": "pytorch_model.bin",
+          "bytes": 126343459,
+          "sha256": "d33a3e9ac5631e2656bdbb79aff1af1099edae5659164735be4b0a381ea53037"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/qovaryx-50m-scratch-base-v2",
+      "revision": "0c538c68781bb34234eb266af8a98cdeb15c9a44",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 200246384,
+          "sha256": "5aa7cf5e5ad87a38bebfc7e6ec7523ab01bfe8ad32350c7af513bd754337e62d"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/qovaryx-elastic-intelligence-1b-scratch-base-v3-experimental",
+      "revision": "324fa1d701d6228cc81052182fe00434efa259ce",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 4001894504,
+          "sha256": "30fa33a06eb302b9e9892ec9f871b44d9f7f7801ebed385c5671e461ac74e523"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/qovaryx-elastic-intelligence-3b-scratch-base-v3-experimental",
+      "revision": "59b3012825fd7f6b216ac3716c18655ae659d121",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 11977385304,
+          "sha256": "9b0a74e7366055767af308b65888f6108932db3ee66e5fce76e7d3d40743c15b"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/vfai-x-3.5-9b-options",
+      "revision": "e90a4637a85d4a48b4e2b976f3cf8fd420f6c9e5",
+      "files": [
+        {
+          "path": "model-00001-of-00004.safetensors",
+          "bytes": 4942706120,
+          "sha256": "0ef6c380d261153eaecb0419509f2afd664df2b7cbcf5fd9d25e61c697de1738"
+        },
+        {
+          "path": "model-00002-of-00004.safetensors",
+          "bytes": 4987757928,
+          "sha256": "0d882d8b6111b4be149926c171e22cad75ca66888eb4081f27a9f871c322824b"
+        },
+        {
+          "path": "model-00003-of-00004.safetensors",
+          "bytes": 4954810240,
+          "sha256": "2e7d5cbb63dea4550c07a82c611f142dc7398aeb9f0d1363ac1ecc502912c02d"
+        },
+        {
+          "path": "model-00004-of-00004.safetensors",
+          "bytes": 3934446832,
+          "sha256": "8e531da3099988535edc18baa24c09c961bc2c67fed95ce4d326f4f3e472e408"
+        }
+      ]
+    },
+    {
+      "repo": "tjarvis91/vfaix-vpa-options-trader",
+      "revision": "4d2150da5ca2dbb4e0b39738d3470089681a482d",
+      "files": [
+        {
+          "path": "model-00001-of-00006.safetensors",
+          "bytes": 2034237568,
+          "sha256": "2aa5f5a7a69be42abcd4aadec1b9350d33e54f740ee0d1e668443aac3fe51fb9"
+        },
+        {
+          "path": "model-00002-of-00006.safetensors",
+          "bytes": 3999615808,
+          "sha256": "9c277429c9e3b85a9adabdd0ad15ba93d188c56a1906175c35dd6ddf303b2f7f"
+        },
+        {
+          "path": "model-00003-of-00006.safetensors",
+          "bytes": 3997274128,
+          "sha256": "7dad65a901787c9e594d9970567e19018e75257aeacc6cfad523d0eb8051fb6a"
+        },
+        {
+          "path": "model-00004-of-00006.safetensors",
+          "bytes": 3997290904,
+          "sha256": "0888be6222285eb238434fe7244d26633153d65f86919a67ce662f35cc6b58ff"
+        },
+        {
+          "path": "model-00005-of-00006.safetensors",
+          "bytes": 3991239264,
+          "sha256": "445b49151b5b1c901eb24b90486df91f32ac5c2a5aeb1fe92ee0cae218740af3"
+        },
+        {
+          "path": "model-00006-of-00006.safetensors",
+          "bytes": 800062816,
+          "sha256": "3e60283d67da63eb86990588472743c03bd6a548cd3d7a9262f98767715d87a0"
+        }
+      ]
+    }
+  ]
+}
