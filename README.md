@@ -1,3 +1,23 @@
+<!-- jeh-hero -->
+<div align="center">
+
+# 🧬 JE Horizon Research
+
+**Empirical Local-AI Studies — Crystallization · JEH-SCOPE Quantization · LAMQ CPU Latency · Elastic Intelligence · Q-RAG · Scratch Bases**
+
+[![Full Papers](https://img.shields.io/badge/Technical_Reports-jehorizon.com%2Fresearch-0ea5e9?style=for-the-badge)](https://jehorizon.com/research/)
+[![Hugging Face Models](https://img.shields.io/badge/Hugging_Face-28%2B_Pinned_Artifacts-f59e0b?style=for-the-badge)](https://huggingface.co/tjarvis91)
+[![Pool Forge](https://img.shields.io/badge/Multi--GPU_Pooling-Pool_Forge-10b981?style=for-the-badge)](https://github.com/jarvist0254/poolforge)
+[![License](https://img.shields.io/badge/Prose-CC_BY_4.0_%7C_Code_Apache--2.0-0f172a?style=for-the-badge)](./LICENSE-APACHE-2.0)
+[![Discord](https://img.shields.io/badge/Discord-Research_%26_Benchmarks-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PtuHZDv5ju)
+
+[**Cluster Shell**](./cluster-shell/) · [**Elastic Intelligence**](./elastic-intelligence/) · [**Crystallization**](./legacy-brain-crystallization/) · [**JEH-SCOPE**](./scope-quant/) · [**LAMQ CPU**](./lookatmyquant-cpu/) · [**Q-RAG**](./q-rag/) · [**RTX 5070 Ti Training**](./rtx-5070-ti-training/) · [**SHA-256 Verifier**](./model-files/)
+
+</div>
+
+---
+<!-- /jeh-hero -->
+
 # JE Horizon Research
 
 Thomas D. Jarvis, Founder, JE Horizon LLC
@@ -78,3 +98,20 @@ Original research prose is licensed under [CC BY 4.0](https://creativecommons.or
 Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
 
 [je-horizon-discord]: https://discord.gg/PtuHZDv5ju
+
+
+<!-- jeh-ecosystem-nav -->
+---
+
+<div align="center">
+
+### 🧭 Explore the JE Horizon Ecosystem
+
+| 🖥️ Multi-GPU & OS | 🪟 Microsoft Store Apps | 🔬 Local-AI Research & Models |
+|---|---|---|
+| [**Pool Forge** (Multi-GPU VRAM Pooling)](https://github.com/jarvist0254/poolforge) | [**Qovaryx** (`9PM4GV91FGFC`)](https://apps.microsoft.com/detail/9PM4GV91FGFC) · [**PyRe GPU**](https://github.com/jarvist0254/pyre-gpu) | [**JE Horizon Research Hub**](https://github.com/jarvist0254/research) |
+| [**Herizon Linux** (Debian 13 + Offline AI)](https://github.com/jarvist0254/herizon-linux) | [**OmniHorizon CRM**](https://github.com/jarvist0254/omnihorizon-crm) · [**ContractorDesk**](https://github.com/jarvist0254/contractordesk) | [**Hugging Face (`tjarvis91`)**](https://huggingface.co/tjarvis91) |
+| [**The Harness & J-Link** (4-Bay GPU Fabric)](https://github.com/jarvist0254/the-harness) | [**FilePerch**](https://github.com/jarvist0254/fileperch) · [**CutoverCheck**](https://github.com/jarvist0254/cutovercheck) · [**RevLatch**](https://github.com/jarvist0254/revlatch) · [**ScopeStamp**](https://github.com/jarvist0254/scopestamp) · [**Wittlet**](https://github.com/jarvist0254/wittlet) | [**Qovaryx Archive (`Qovaryx`)**](https://huggingface.co/Qovaryx) · [**Portfolio**](https://jarvist0254.github.io) |
+
+</div>
+<!-- /jeh-ecosystem-nav -->
